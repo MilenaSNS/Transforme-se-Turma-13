@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Material 1 - Atividade 4 (While)</title>
+    <link rel="shortcut icon" href="#">
+</head>
+
+<body>
+
+    <h1>Atividade 4 - Loops com While</h1>
+    <p>Abra o console (F12) para ver os resultados.</p>
+
+    <script>
+        // a) conta de 1 até 20 usando while
+        console.log("--- a) Contando de 1 a 20 ---");
+        let contador = 1;
+
+        while (contador <= 20) {
+            console.log(contador);
+            contador++; // aumenta 1 a cada volta para não travar num loop infinito
+        }
+
+        // b) soma os números de 1 até 10
+        console.log("--- b) Soma de 1 a 10 ---");
+        let numero = 1;
+        let soma = 0;
+
+        while (numero <= 10) {
+            soma += numero; // vai acumulando o total
+            numero++;
+        }
+
+        console.log("Soma total:", soma);
+
+        // c) contagem regressiva de 10 até 1
+        console.log("--- c) Contagem regressiva de 10 a 1 ---");
+        let regressiva = 10;
+
+        while (regressiva >= 1) {
+            console.log(regressiva);
+            regressiva--; // diminui 1 a cada volta
+        }
+    </script>
+
+</body>
+
+</html>

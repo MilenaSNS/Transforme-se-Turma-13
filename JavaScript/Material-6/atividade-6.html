@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Material 6 - Atividade 6 (Lista de Produtos)</title>
+    <link rel="shortcut icon" href="#">
+</head>
+
+<body>
+
+    <h1>Atividade 6 - Lista de Produtos</h1>
+    <p>Abra o console (F12) para ver o resultado.</p>
+
+    <script>
+        let produtos = ["Teclado", "Mouse", "Monitor", "Notebook", "Impressora"];
+
+        // a) mostra a posição de "Notebook"
+        let posicaoNotebook = produtos.indexOf("Notebook");
+        console.log("a) Posição do Notebook:", posicaoNotebook);
+
+        // b) cria um novo array pegando do índice 0 até antes do 3
+        let primeirosProdutos = produtos.slice(0, 3);
+        console.log("b) Novo array com slice(0, 3):", primeirosProdutos);
+
+        // c) remove 2 itens a partir da posição 1 ("Mouse" e "Monitor")
+        produtos.splice(1, 2);
+
+        // d) adiciona "Webcam" na posição 1 sem remover nada (o 0 significa remover 0 itens)
+        produtos.splice(1, 0, "Webcam");
+
+        // e) mostra o array final
+        console.log("e) Array final:", produtos);
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Material 1 - Atividade 3 (Toggle)</title>
+    <link rel="shortcut icon" href="#">
+    <style>
+        body {
+            background-color: white;
+            color: black;
+        }
+
+        .modo-escuro {
+            background-color: black;
+            color: white;
+            padding: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Meu Site</h1>
+    <button id="btnModo" onclick="alternarModo()">🌙 Modo Escuro</button>
+
+    <script>
+        let botao = document.getElementById("btnModo");
+
+        function alternarModo() {
+            // adiciona a classe se não tiver, ou remove se já tiver
+            document.body.classList.toggle("modo-escuro");
+
+            // muda o texto do botão conforme o modo atual
+            if (document.body.classList.contains("modo-escuro")) {
+                botao.textContent = "☀️ Modo Claro";
+            } else {
+                botao.textContent = "🌙 Modo Escuro";
+            }
+        }
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operadores Lógicos Avançados</title>
+</head>
+
+<body>
+
+    <h1>Operadores Lógicos (Com Múltiplas Condições)</h1>
+    <p>Abra o console para ver os resultados.</p>
+
+    <script>
+        let idade = 17;
+        let temCarteira = false;
+        let comPais = true;
+
+        console.log("=== RESULTADOS ===");
+
+        // 1
+        console.log("1)", idade >= 18 && temCarteira);
+
+        // 2
+        console.log("2)", idade >= 18 || comPais);
+
+        // 3
+        console.log("3)", !temCarteira);
+
+        // 4
+        console.log("4)", idade >= 18 && (temCarteira || comPais));
+    </script>
+
+</body>
+
+</html>

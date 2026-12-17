@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oficina de Jogos Retrô</title>
+    <link rel="shortcut icon" href="#">
+
+    <!-- Bootstrap via CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #f4f4f4;
+        }
+
+        /* a) mudança suave nos botões ao passar o mouse */
+        .btn {
+            transition: background-color 0.3s ease, transform 0.3s ease, opacity 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            opacity: 0.92;
+        }
+
+        /* b) cards aumentam um pouco de tamanho no hover */
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: scale(1.04);
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+        }
+
+        /* c) botão principal "Inscreva-se" pulsando */
+        @keyframes pulsar {
+            0% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.08);
+            }
+
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        .btn-pulsar {
+            animation: pulsar 1.5s infinite;
+        }
+
+        .btn-pulsar:hover {
+            animation-play-state: paused;
+        }
+
+        /* d) alertas entram deslizando da esquerda para a direita */
+        @keyframes deslizar {
+            from {
+                opacity: 0;
+                transform: translateX(-60px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .alert {
+            animation: deslizar 0.8s ease;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container py-5">
+
+        <!-- 1. Cabeçalho centralizado -->
+        <header class="bg-dark text-white text-center p-5 rounded-3 mb-5">
+            <h1 class="mb-3">Oficina de Jogos Retrô</h1>
+            <p class="lead mb-4">
+                Aprenda a criar cenários, personagens e fases inspirados nos grandes clássicos de 8-bit e 16-bit.
+            </p>
+
+            <button id="btnInscrever" class="btn btn-primary btn-lg btn-pulsar">
+                Inscreva-se
+            </button>
+
+            <!-- onde o alerta de inscrição aparece ao clicar -->
+            <div id="mensagemInscricao" class="mt-4"></div>
+        </header>
+
+        <!-- 4. Cards das oficinas -->
+        <section class="mb-5">
+            <h2 class="h4 mb-3">Trilhas Disponíveis</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Pixel Art 16-bit</h5>
+                            <p class="card-text">Aprenda a desenhar personagens, controles clássicos e cenários pixel
+                                por pixel.</p>
+                            <a href="#" class="btn btn-primary mt-auto">Saiba Mais</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Design de Fases</h5>
+                            <p class="card-text">Entenda como montar mapas, obstáculos e segredos no estilo dos jogos
+                                dos anos 90.</p>
+                            <a href="#" class="btn btn-primary mt-auto">Saiba Mais</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Lógica de RPG</h5>
+                            <p class="card-text">Crie sistemas de inventário, batalhas por turno e diálogos do zero.</p>
+                            <a href="#" class="btn btn-primary mt-auto">Saiba Mais</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Três botões coloridos do Bootstrap -->
+        <section class="mb-5 text-center">
+            <h2 class="h4 mb-3">Ações do Participante</h2>
+            <div class="d-flex justify-content-center gap-2 flex-wrap">
+                <button type="button" class="btn btn-primary">Ver Programação</button>
+                <button type="button" class="btn btn-success">Confirmar Presença</button>
+                <button type="button" class="btn btn-danger">Cancelar Reserva</button>
+            </div>
+        </section>
+
+        <!-- 3. Quatro alertas do Bootstrap -->
+        <section>
+            <h2 class="h4 mb-3">Avisos das Turmas</h2>
+
+            <div class="alert alert-success" role="alert">
+                Cadastro realizado com sucesso!
+            </div>
+            <div class="alert alert-danger" role="alert">
+                Erro ao realizar o cadastro!
+            </div>
+            <div class="alert alert-warning" role="alert">
+                Atenção! As vagas são limitadas.
+            </div>
+            <div class="alert alert-info" role="alert">
+                Novas turmas disponíveis!
+            </div>
+        </section>
+
+    </div>
+
+    <script>
+        let btnInscrever = document.getElementById("btnInscrever");
+        let mensagemInscricao = document.getElementById("mensagemInscricao");
+
+        // mostra a mensagem de sucesso usando o alerta do Bootstrap
+        btnInscrever.addEventListener("click", function () {
+            mensagemInscricao.innerHTML =
+                '<div class="alert alert-success" role="alert">Inscrição realizada com sucesso!</div>';
+        });
+    </script>
+
+</body>
+
+</html>

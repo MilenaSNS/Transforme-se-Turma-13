@@ -1,0 +1,12 @@
+Atividade 1 — Revisão
+a) O que é um formulário?
+É uma área da página criada para coletar informações do usuário, como cadastro, login, pesquisa ou contato, e enviar esses dados para serem processados.
+
+b) Qual a função do HTML em um formulário?
+Criar a estrutura e os elementos do formulário, como a tag <form>, os rótulos (<label>), os campos de entrada (<input>, <textarea>) e o botão de envio (<button>).
+
+c) Qual a função do CSS em um formulário?
+Deixar o formulário organizado e bonito visualmente, definir cores, fontes, espaçamentos, bordas, sombras, alinhamento e efeitos visuais (como :focus ao clicar no campo e :hover no botão).
+
+d) Qual a função do JS em um formulário?
+Dar comportamento e interatividade, principalmente validando os dados antes do envio (conferindo se um campo está vazio ou se o e-mail é válido), mostrando mensagens de erro ou sucesso na tela e evitando que a página recarregue sem necessidade.

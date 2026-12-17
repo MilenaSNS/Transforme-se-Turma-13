@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Material 6 - Atividade 4 (Push, Unshift, Pop, Shift)</title>
+  <link rel="shortcut icon" href="#">
+</head>
+
+<body>
+
+  <h1>Atividade 4 - Adicionar e Remover</h1>
+  <p>Abra o console (F12) para ver cada passo.</p>
+
+  <script>
+    let numeros = [10, 20, 30];
+    console.log("Inicial:", numeros.join(", "));
+
+    // a) adiciona 40 no final
+    numeros.push(40);
+    console.log("a) Depois do push(40):", numeros.join(", "));
+
+    // b) adiciona 5 no início
+    numeros.unshift(5);
+    console.log("b) Depois do unshift(5):", numeros.join(", "));
+
+    // c) remove o último item (40)
+    numeros.pop();
+    console.log("c) Depois do pop():", numeros.join(", "));
+
+    // d) remove o primeiro item (5)
+    numeros.shift();
+    console.log("d) Depois do shift():", numeros.join(", "));
+  </script>
+
+</body>
+
+</html>

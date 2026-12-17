@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Material 6 - Atividade 7 (Percorrer Arrays)</title>
+    <link rel="shortcut icon" href="#">
+</head>
+
+<body>
+
+    <h1>Atividade 7 - Percorrer Arrays</h1>
+    <p>Abra o console (F12) para ver os resultados.</p>
+
+    <script>
+        let numeros = [10, 20, 30, 40, 50];
+
+        // a) percorre o array com for mostrando a posição e o valor
+        console.log("--- a) Usando for ---");
+        for (let i = 0; i < numeros.length; i++) {
+            console.log("Posição " + i + ": " + numeros[i]);
+        }
+
+        // b) percorre o array com forEach mostrando o dobro de cada número
+        console.log("--- b) Dobro usando forEach ---");
+        numeros.forEach(function (numero) {
+            console.log(numero * 2);
+        });
+    </script>
+
+</body>
+
+</html>

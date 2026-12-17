@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Material 2 - Atividade 5 (Validação em Tempo Real)</title>
+    <link rel="shortcut icon" href="#">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5;
+            padding: 40px 20px;
+        }
+
+        form {
+            background-color: white;
+            max-width: 400px;
+            margin: 0 auto;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 22px;
+            margin-bottom: 20px;
+        }
+
+        .campo {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box;
+        }
+
+        input:focus {
+            outline: none;
+        }
+
+        .erro {
+            border-color: red;
+        }
+
+        .ok {
+            border-color: green;
+        }
+
+        .msg-erro {
+            color: red;
+            font-size: 13px;
+            margin-top: 4px;
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <form>
+        <h1>Validação em Tempo Real</h1>
+
+        <div class="campo">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" placeholder="Digite seu nome">
+            <span id="erroNome" class="msg-erro"></span>
+        </div>
+
+        <div class="campo">
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" placeholder="Digite seu e-mail">
+            <span id="erroEmail" class="msg-erro"></span>
+        </div>
+    </form>
+
+    <script>
+        let nome = document.getElementById("nome");
+        let email = document.getElementById("email");
+        let erroNome = document.getElementById("erroNome");
+        let erroEmail = document.getElementById("erroEmail");
+
+        // valida o nome a cada tecla solta
+        nome.addEventListener("keyup", function () {
+            if (nome.value.trim().length < 3) {
+                nome.classList.add("erro");
+                nome.classList.remove("ok");
+                erroNome.textContent = "O nome precisa ter no mínimo 3 letras.";
+            } else {
+                nome.classList.remove("erro");
+                nome.classList.add("ok");
+                erroNome.textContent = "";
+            }
+        });
+
+        // valida o e-mail a cada tecla solta
+        email.addEventListener("keyup", function () {
+            if (!email.value.includes("@")) {
+                email.classList.add("erro");
+                email.classList.remove("ok");
+                erroEmail.textContent = "O e-mail precisa conter @.";
+            } else {
+                email.classList.remove("erro");
+                email.classList.add("ok");
+                erroEmail.textContent = "";
+            }
+        });
+    </script>
+
+</body>
+
+</html>

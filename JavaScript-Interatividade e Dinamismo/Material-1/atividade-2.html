@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Material 1 - Atividade 2 (Estilos Dinâmicos)</title>
+  <link rel="shortcut icon" href="#">
+  <style>
+    #caixa {
+      background-color: gray;
+      padding: 20px;
+      text-align: center;
+      margin-bottom: 15px;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div id="caixa">Minha Caixa</div>
+
+  <button onclick="mudarCor('red')">Vermelho</button>
+  <button onclick="mudarCor('green')">Verde</button>
+  <button onclick="mudarCor('blue')">Azul</button>
+
+  <script>
+    // pega a div pelo id
+    let caixa = document.getElementById("caixa");
+
+    // recebe o nome da cor do botão clicado e aplica no fundo da caixa
+    function mudarCor(cor) {
+      caixa.style.backgroundColor = cor;
+    }
+  </script>
+
+</body>
+
+</html>

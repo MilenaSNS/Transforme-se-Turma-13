@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Material 1 - Atividade 3 (Soma com Loops)</title>
+    <link rel="shortcut icon" href="#">
+</head>
+
+<body>
+
+    <h1>Atividade 3 - Soma de Números</h1>
+    <p>Abra o console (F12) para ver o resultado das somas.</p>
+
+    <script>
+        // a) soma todos os números de 1 até 50
+        let soma1a50 = 0;
+
+        for (let i = 1; i <= 50; i++) {
+            soma1a50 += i; // vai guardando e somando cada número na variável
+        }
+
+        console.log("a) Soma de 1 a 50:", soma1a50);
+
+        // b) soma só os números pares de 2 até 100
+        let somaPares = 0;
+
+        for (let i = 2; i <= 100; i += 2) {
+            somaPares += i; // pula de 2 em 2 e vai acumulando o total
+        }
+
+        console.log("b) Soma dos pares de 2 a 100:", somaPares);
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Material 1 - Atividade 4 (Contador)</title>
+    <link rel="shortcut icon" href="#">
+    <style>
+        body {
+            text-align: center;
+            padding: 30px;
+        }
+
+        button {
+            padding: 8px 16px;
+            margin: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Contador</h1>
+    <h2 id="numero">0</h2>
+
+    <button onclick="alterar(-5)">-5</button>
+    <button onclick="alterar(-1)">-1</button>
+    <button onclick="alterar(1)">+1</button>
+    <button onclick="alterar(5)">+5</button>
+
+    <p id="mensagem"></p>
+
+    <script>
+        let contador = 0;
+        let numeroTela = document.getElementById("numero");
+        let mensagem = document.getElementById("mensagem");
+
+        // soma ou subtrai o valor do botão clicado e atualiza a tela
+        function alterar(valor) {
+            contador += valor;
+            numeroTela.textContent = contador;
+
+            // confere se chegou em 10 para mudar o fundo e mostrar a mensagem
+            if (contador === 10) {
+                document.body.style.backgroundColor = "lightgreen";
+                mensagem.textContent = "Você chegou em 10!";
+            } else {
+                document.body.style.backgroundColor = "white";
+                mensagem.textContent = "";
+            }
+        }
+    </script>
+
+</body>
+
+</html>

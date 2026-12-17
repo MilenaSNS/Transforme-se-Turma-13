@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Material 1 - Atividade 1 (Mudando Texto)</title>
+    <link rel="shortcut icon" href="#">
+    <style>
+        h1 {
+            color: blue;
+        }
+
+        button {
+            background-color: green;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 id="titulo">Bem-vindo</h1>
+    <button id="botao">Mudar</button>
+
+    <script>
+        // pega o título e o botão pelo id
+        let titulo = document.getElementById("titulo");
+        let botao = document.getElementById("botao");
+
+        // quando clicar no botão, troca o texto do h1
+        botao.addEventListener("click", function () {
+            titulo.textContent = "Bem-vindo ao Meu Site! 🚀";
+        });
+    </script>
+
+</body>
+
+</html>

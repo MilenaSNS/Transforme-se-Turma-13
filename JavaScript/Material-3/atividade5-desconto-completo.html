@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Material 3 - Atividade 5</title>
+  <link rel="shortcut icon" href="#">
+</head>
+
+<body>
+
+  <h1>Atividade 5 - Desconto Completo</h1>
+  <p>Informe o valor da compra na janela de entrada e confira o relatório no console (F12).</p>
+
+  <script>
+    // abre uma caixa de texto para digitar o valor da compra e transforma em número
+    let valorCompra = Number(prompt("Digite o valor da compra:"));
+    let percentualDesconto = 0;
+
+    // vê em qual faixa de desconto o valor se encaixa
+    if (valorCompra <= 50) {
+      percentualDesconto = 0;
+    } else if (valorCompra <= 100) {
+      percentualDesconto = 5;
+    } else if (valorCompra <= 200) {
+      percentualDesconto = 10;
+    } else {
+      percentualDesconto = 15;
+    }
+
+    // calcula o desconto em reais e o valor final
+    let valorDesconto = (valorCompra * percentualDesconto) / 100;
+    let valorFinal = valorCompra - valorDesconto;
+
+    // mostra o relatório no console
+    console.log("=== RELATÓRIO DE DESCONTO ===");
+    console.log("1. Valor da compra: R$ " + valorCompra.toFixed(2));
+    console.log("2. Percentual de desconto: " + percentualDesconto + "%");
+    console.log("3. Valor do desconto: R$ " + valorDesconto.toFixed(2));
+    console.log("4. Valor final a pagar: R$ " + valorFinal.toFixed(2));
+  </script>
+
+</body>
+
+</html>

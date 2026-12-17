@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Material 3 - Atividade 6</title>
+    <link rel="shortcut icon" href="#">
+</head>
+
+<body>
+
+    <h1>Atividade 6 - Desconto em Viagens</h1>
+    <p>Abra o console (F12) para ver o resultado.</p>
+
+    <script>
+        // valor do pacote de viagem (trocar aqui para testar 1000, 2500 e 4000)
+        let valorPacote = 2000;
+        let percentualDesconto = 0;
+
+        // confere em qual faixa de desconto o pacote entra
+        if (valorPacote >= 3000) {
+            percentualDesconto = 15; // conferir se no slide é 15%
+        } else if (valorPacote >= 1500) {
+            percentualDesconto = 10;
+        } else {
+            percentualDesconto = 0; // conferir se no slide é 0%
+        }
+
+        // calcula o desconto e o valor final
+        let valorDesconto = (valorPacote * percentualDesconto) / 100;
+        let valorFinal = valorPacote - valorDesconto;
+
+        // mostra o resultado no console
+        console.log("Valor da viagem: R$ " + valorPacote);
+        console.log("Desconto: " + percentualDesconto + "%");
+        console.log("Valor do desconto: R$ " + valorDesconto);
+        console.log("Total a pagar: R$ " + valorFinal);
+    </script>
+
+</body>
+
+</html>

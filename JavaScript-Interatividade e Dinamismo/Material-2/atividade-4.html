@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Material 2 - Atividade 4 (Validação)</title>
+    <link rel="shortcut icon" href="#">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5;
+            padding: 40px 20px;
+        }
+
+        form {
+            background-color: white;
+            max-width: 400px;
+            margin: 0 auto;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 22px;
+            margin-bottom: 20px;
+        }
+
+        .campo {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box;
+        }
+
+        input:focus {
+            outline: none;
+        }
+
+        /* classes pedidas para erro e sucesso */
+        .erro {
+            border-color: red;
+        }
+
+        .ok {
+            border-color: green;
+        }
+
+        .msg-erro {
+            color: red;
+            font-size: 13px;
+            margin-top: 4px;
+            display: block;
+        }
+
+        #mensagemSucesso {
+            color: green;
+            font-weight: bold;
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #1976d2;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #125aa0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- novalidate evita que o navegador bloqueie o envio antes do nosso JS validar -->
+    <form id="formulario" novalidate>
+        <h1>Cadastro</h1>
+
+        <div class="campo">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" placeholder="Digite seu nome">
+            <span id="erroNome" class="msg-erro"></span>
+        </div>
+
+        <div class="campo">
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" placeholder="Digite seu e-mail">
+            <span id="erroEmail" class="msg-erro"></span>
+        </div>
+
+        <button type="submit">Enviar</button>
+        <p id="mensagemSucesso"></p>
+    </form>
+
+    <script>
+        let formulario = document.getElementById("formulario");
+        let nome = document.getElementById("nome");
+        let email = document.getElementById("email");
+        let erroNome = document.getElementById("erroNome");
+        let erroEmail = document.getElementById("erroEmail");
+        let mensagemSucesso = document.getElementById("mensagemSucesso");
+
+        formulario.addEventListener("submit", function (event) {
+            // impede a página de recarregar ao clicar em Enviar
+            event.preventDefault();
+
+            let valido = true;
+
+            // valida o nome (mínimo 3 letras, tirando espaços extras nas pontas)
+            if (nome.value.trim().length < 3) {
+                nome.classList.add("erro");
+                nome.classList.remove("ok");
+                erroNome.textContent = "O nome precisa ter no mínimo 3 letras.";
+                valido = false;
+            } else {
+                nome.classList.remove("erro");
+                nome.classList.add("ok");
+                erroNome.textContent = "";
+            }
+
+            // valida o e-mail (precisa ter @)
+            if (!email.value.includes("@")) {
+                email.classList.add("erro");
+                email.classList.remove("ok");
+                erroEmail.textContent = "O e-mail precisa conter @.";
+                valido = false;
+            } else {
+                email.classList.remove("erro");
+                email.classList.add("ok");
+                erroEmail.textContent = "";
+            }
+
+            // se os dois estiverem certos, mostra a mensagem de sucesso
+            if (valido) {
+                mensagemSucesso.textContent = "Formulário enviado com sucesso!";
+            } else {
+                mensagemSucesso.textContent = "";
+            }
+        });
+    </script>
+
+</body>
+
+</html>

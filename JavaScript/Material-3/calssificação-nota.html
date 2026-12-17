@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classificação de Notas</title>
+</head>
+<body>
+
+  <h1>Classificador de Notas</h1>
+  <p>Responda à caixinha que apareceu na tela e depois abra o console (F12) para ver a classificação.</p>
+
+  <script>
+    // 1. O prompt abre a pergunta, e o Number() garante que o texto digitado vire um número
+    let nota = Number(prompt("Qual foi a sua nota?")); 
+
+    console.log("Nota digitada:", nota);
+
+    // 2. Estrutura if / else if / else
+    if (nota >= 9) {
+        console.log("Excelente");
+    } 
+    else if (nota >= 7) {
+        console.log("Bom");
+    } 
+    else if (nota >= 5) {
+        console.log("Regular");
+    } 
+    else {
+        console.log("Insuficiente");
+    }
+  </script>
+
+</body>
+</html>

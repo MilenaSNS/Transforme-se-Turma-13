@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pode Votar?</title>
+</head>
+
+<body>
+
+    <h1>Verificador de Voto</h1>
+    <p>Responda a caixinha que apareceu na tela e depois abra o console (F12) para ver o resultado.</p>
+
+    <script>
+        // a- Pergunta a idade (Abre uma caixa para o usuário digitar)
+        // O a fun Number() em volta serve para garantir que o texto digitado seja transformado em um número.
+        let idade = Number(prompt("Qual é a sua idade?"));
+
+        console.log("Idade digitada:", idade);
+
+        // b- SE idade >= 16
+        if (idade >= 16) {  
+            console.log("Pode votar");
+        }
+        // c- SENÃO
+        else {
+            console.log("Não pode votar");
+        }
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Material 6 - Atividade 2 (Acesso e Length)</title>
+    <link rel="shortcut icon" href="#">
+</head>
+
+<body>
+
+    <h1>Atividade 2 - Acesso e Length</h1>
+    <div id="resultado"></div>
+
+    <script>
+        let cidades = ["SP", "RJ", "MG", "BA", "RS"];
+
+        // pega a div do HTML para escrever os resultados na tela
+        let resultado = document.getElementById("resultado");
+
+        // a) primeiro item (sempre posição 0)
+        resultado.innerHTML += "<p>a) Primeiro item: " + cidades[0] + "</p>";
+
+        // b) último item usando length - 1
+        resultado.innerHTML += "<p>b) Último item: " + cidades[cidades.length - 1] + "</p>";
+
+        // c) total de itens no array
+        resultado.innerHTML += "<p>c) Total de itens: " + cidades.length + "</p>";
+
+        // d) item que está na posição 2
+        resultado.innerHTML += "<p>d) Item da posição 2: " + cidades[2] + "</p>";
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,8 @@
+1. O que é uma função?
+Uma função é um bloco de código criado para fazer uma tarefa específica. Em vez de escrever as mesmas linhas soltas pelo programa, a gente junta essas instruções, dá um nome para o bloco e chama ele sempre que precisar executar aquela ação.
+
+2. Por que usar funções?
+Principalmente para reaproveitar código e não precisar ficar repetindo a mesma lógica várias vezes. Elas também deixam o programa mais organizado, mais fácil de entender e muito mais simples de manter, se precisar corrigir ou mudar alguma coisa, você altera só dentro da função e já atualiza em todos os lugares onde ela é usada.
+
+3. Exemplo de função do dia a dia
+Usar um micro-ondas para esquentar comida. Você coloca o prato e informa o tempo, aperta iniciar para ele executar sempre o mesmo processo interno, e no final ele te entrega a comida quente (o resultado). Sempre que precisa esquentar algo, você só "chama" essa mesma ação sem precisar montar o processo do zero.

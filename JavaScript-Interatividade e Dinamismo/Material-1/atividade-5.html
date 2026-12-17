@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Pessoal - Milena</title>
+    <link rel="shortcut icon" href="#">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            color: #222;
+            padding: 40px 20px;
+        }
+
+        .container {
+            background-color: white;
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 30px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #222;
+            margin-bottom: 15px;
+        }
+
+        p {
+            margin-bottom: 25px;
+            color: #555;
+        }
+
+        button {
+            padding: 8px 14px;
+            margin: 4px;
+            border: 1px solid #333;
+            background-color: white;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #eee;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1 id="titulo">Página da Milena</h1>
+        <p>Página simples criada para testar mudanças de estilo e texto com JavaScript.</p>
+
+        <button onclick="mudarCor()">Mudar Cor</button>
+        <button onclick="mudarTexto()">Mudar Texto</button>
+        <button onclick="esconderTitulo()">Esconder</button>
+        <button onclick="mostrarTitulo()">Mostrar</button>
+    </div>
+
+    <script>
+        let titulo = document.getElementById("titulo");
+
+        // alterna a cor do título entre roxo e preto
+        function mudarCor() {
+            if (titulo.style.color === "purple") {
+                titulo.style.color = "#222";
+            } else {
+                titulo.style.color = "purple";
+            }
+        }
+
+        // troca o texto do título e volta para o original se clicar de novo
+        function mudarTexto() {
+            if (titulo.textContent === "Página da Milena") {
+                titulo.textContent = "Testando JavaScript na prática";
+            } else {
+                titulo.textContent = "Página da Milena";
+            }
+        }
+
+        // esconde o título
+        function esconderTitulo() {
+            titulo.style.display = "none";
+        }
+
+        // mostra o título de volta
+        function mostrarTitulo() {
+            titulo.style.display = "block";
+        }
+    </script>
+
+</body>
+
+</html>

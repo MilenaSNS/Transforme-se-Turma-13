@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Material 5 - Atividade 3 (Funções)</title>
+    <link rel="shortcut icon" href="#">
+</head>
+
+<body>
+
+    <h1>Atividade 3 - Função de Apresentação</h1>
+    <p>Abra o console (F12) para ver as informações.</p>
+
+    <script>
+        // cria a função que recebe os dados da pessoa e mostra tudo no console
+        function apresentar(nome, cidade, estuda, vaiFazerEnem) {
+            console.log("Olá, " + nome + "!");
+            console.log("Cidade: " + cidade);
+            console.log("Estuda: " + estuda);
+            console.log("Vai fazer ENEM: " + vaiFazerEnem);
+            console.log("------------------------");
+        }
+
+        // chama a função 5 vezes passando informações diferentes
+        apresentar("Maria", "São Paulo", "Sim", "Sim");
+        apresentar("João", "Campinas", "Sim", "Não");
+        apresentar("Ana", "Guarulhos", "Não", "Sim");
+        apresentar("Lucas", "Santos", "Sim", "Sim");
+        apresentar("Carla", "Osasco", "Não", "Não");
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Material 3 - Atividade 7</title>
+  <link rel="shortcut icon" href="#">
+</head>
+
+<body>
+
+  <h1>Atividade 7 - Validação Completa</h1>
+  <p>Preencha os dados nas caixas de texto e confira o resultado no console (F12).</p>
+
+  <script>
+    // abre as caixas de texto para digitar os dados
+    let nome = prompt("Digite seu nome:");
+    let email = prompt("Digite seu e-mail:");
+    let idade = Number(prompt("Digite sua idade:"));
+
+    // guarda se cada campo passou na validação
+    let nomeValido = false;
+    let emailValido = false;
+    let idadeValida = false;
+
+    // 1. vê se o nome tem pelo menos 3 caracteres
+    if (nome.length >= 3) {
+      nomeValido = true;
+      console.log("Nome: válido");
+    } else {
+      console.log("Nome inválido: precisa ter no mínimo 3 caracteres.");
+    }
+
+    // 2. vê se o e-mail tem .com
+    if (email.includes(".com")) {
+      emailValido = true;
+      console.log("E-mail: válido");
+    } else {
+      console.log("E-mail inválido: precisa ter .com.");
+    }
+
+    // 3. vê se a idade é maior que 0
+    if (idade > 0) {
+      idadeValida = true;
+      console.log("Idade: válida");
+    } else {
+      console.log("Idade inválida: precisa ser maior que 0.");
+    }
+
+    // só aprova no final se os três campos estiverem certos
+    if (nomeValido && emailValido && idadeValida) {
+      console.log("Cadastro aprovado! Todos os dados estão certos.");
+    } else {
+      console.log("Cadastro recusado. Confira o que deu erro acima.");
+    }
+  </script>
+
+</body>
+
+</html>

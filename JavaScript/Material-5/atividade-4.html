@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Material 5 - Atividade 4 (Calculadora)</title>
+    <link rel="shortcut icon" href="#">
+</head>
+
+<body>
+
+    <h1>Atividade 4 - Calculadora</h1>
+    <div id="resultado"></div>
+
+    <script>
+        // pega a div do HTML onde os resultados vão aparecer
+        let resultado = document.getElementById("resultado");
+
+        // 1. função de soma
+        function somar(a, b) {
+            let total = a + b;
+            resultado.innerHTML += "<p>" + a + " + " + b + " = " + total + "</p>";
+        }
+
+        // 2. função de subtração
+        function subtrair(a, b) {
+            let total = a - b;
+            resultado.innerHTML += "<p>" + a + " - " + b + " = " + total + "</p>";
+        }
+
+        // 3. função de multiplicação
+        function multiplicar(a, b) {
+            let total = a * b;
+            resultado.innerHTML += "<p>" + a + " x " + b + " = " + total + "</p>";
+        }
+
+        // 4. função de divisão
+        function dividir(a, b) {
+            if (b === 0) {
+                resultado.innerHTML += "<p>" + a + " / " + b + " = Não é possível dividir por zero</p>";
+            } else {
+                let total = a / b;
+                resultado.innerHTML += "<p>" + a + " / " + b + " = " + total + "</p>";
+            }
+        }
+
+        // chamando cada função 5 vezes e separando por título na página
+        resultado.innerHTML += "<h2>Soma</h2>";
+        somar(10, 5);
+        somar(20, 30);
+        somar(7, 8);
+        somar(100, 25);
+        somar(4, 9);
+
+        resultado.innerHTML += "<h2>Subtração</h2>";
+        subtrair(20, 5);
+        subtrair(50, 12);
+        subtrair(10, 3);
+        subtrair(100, 45);
+        subtrair(15, 15);
+
+        resultado.innerHTML += "<h2>Multiplicação</h2>";
+        multiplicar(3, 4);
+        multiplicar(5, 6);
+        multiplicar(10, 8);
+        multiplicar(7, 7);
+        multiplicar(2, 15);
+
+        resultado.innerHTML += "<h2>Divisão</h2>";
+        dividir(10, 2);
+        dividir(20, 4);
+        dividir(100, 5);
+        dividir(15, 3);
+        dividir(9, 2);
+    </script>
+
+</body>
+
+</html>
